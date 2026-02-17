@@ -9,7 +9,7 @@ import logging
 import sys
 from typing import Optional
 
-from lingua_franca.utils.config import get_config
+from multilingua.utils.config import get_config
 
 
 def setup_logging(
